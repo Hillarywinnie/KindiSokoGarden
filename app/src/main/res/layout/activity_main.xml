@@ -11,14 +11,15 @@
 
     <TextView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="67dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"
+        android:background="@drawable/mainshape"
         android:text="Soko Garden"
-        android:textSize="40sp"
         android:textAlignment="center"
-        android:textStyle="bold"
         android:textColor="#B078E0"
-        android:layout_marginTop="10dp"
-         />
+        android:textSize="40sp"
+        android:textStyle="bold" />
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -29,6 +30,7 @@
         android:layout_marginEnd="15dp"
         android:textColor="@color/white"
         android:backgroundTint="#DB6ED9"
+        android:layout_marginBottom="40dp"
         android:textSize="23dp"/>
     <Button
         android:layout_width="match_parent"
@@ -38,9 +40,27 @@
         android:textStyle="bold"
         android:layout_marginStart="15dp"
         android:layout_marginEnd="15dp"
+        android:layout_marginBottom="20dp"
         android:textColor="@color/white"
         android:backgroundTint="#DB6ED9"
         android:textSize="23dp"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/about"
+        android:text="About Info"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:backgroundTint="#6A053E"/>
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressBar"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerView"
+        tools:listitem="@layout/single_item"/>
 
 
 </LinearLayout>
